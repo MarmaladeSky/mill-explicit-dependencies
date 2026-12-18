@@ -1,6 +1,6 @@
 //| mill-version: 1.4.0
 //| mvnDeps:
-//|   - "digital.junkie::mill-explicit-dependencies:1.4.0-SNAPSHOT"
+//|   - "digital.junkie::mill-explicit-dependencies:1.4.0"
 
 package build
 import mill.*, scalalib.*
