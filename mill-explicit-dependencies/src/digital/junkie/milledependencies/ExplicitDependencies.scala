@@ -23,6 +23,7 @@ import scala.xml.XML
 import mill.javalib.Lib
 import mill.api.daemon.Result
 import mill.api.daemon.Logger
+import mill.api.MappedRoots
 
 final case class Dependency(
     organization: String,
@@ -335,13 +336,19 @@ trait ExplicitDependencies extends mill.scalalib.ScalaModule {
     }
   }
 
+  private def decodeMappedRoots(path: String): String = {
+    MappedRoots.get.foldLeft(path) { (decoded, root) =>
+      decoded.replace(s"$${${root.key}}", root.path.toString)
+    }
+  }
+
   private def usedDependencies(
       analysisFile: os.Path,
       sv: String
   ): Set[Dependency] = {
     val analysis = readAnalysis(analysisFile)
     analysis.relations.allLibraryDeps
-      .map(d => os.Path(d.id()))
+      .map(d => os.Path(decodeMappedRoots(d.id())))
       .map(_.toIO)
       .flatMap(jarToDependency(_, sv))
       .toSet
