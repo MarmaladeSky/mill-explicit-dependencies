@@ -21,7 +21,7 @@ object `mill-explicit-dependencies`
   def publishVersion = "1.4.1-SNAPSHOT"
   // versions are aligned with ones used by mill of the given version
   def scalaVersion = "3.9.0"
-  def zincVersion = "2.1.0"
+  def zincVersion = "2.1.1"
   def upickleVersion = "4.4.3"
 
   def scalacOptions = {
