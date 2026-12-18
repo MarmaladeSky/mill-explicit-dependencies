@@ -11,8 +11,8 @@ The plugin is available since Mill 1.0.5 and tested against Scala Versions
 | Scala   | 
 |---------|
 | 2.13.18 | 
-| 3.3.8   | 
-| 3.10.0  |
+| 3.3.9   | 
+| 3.10.1  |
 
 For older versions compatibility see [the tests results](#integration-tests-results)
 
@@ -75,10 +75,11 @@ Plugin's bugfixes are delivered as x.y.z.λ.
 | 2.12.15    | FAIL        | 2.13.15    | PASS        | 3.3.6   | PASS        |
 | 2.12.16    | FAIL        | 2.13.16    | PASS        | 3.3.7   | PASS        |
 | 2.12.17    | FAIL        | 2.13.17    | PASS        | 3.3.8   | PASS        |
-| 2.12.18    | PASS        | 2.13.18    | PASS        | 3.4.0   | PASS        |
-| 2.12.19    | PASS        |            |             | 3.4.1   | PASS        |
-| 2.12.20    | PASS        |            |             | 3.4.2   | PASS        |
-| 2.12.21    | PASS        |            |             | 3.4.3   | PASS        |
+| 2.12.18    | PASS        | 2.13.18    | PASS        | 3.3.9   | PASS        |
+| 2.12.19    | PASS        |            |             | 3.4.0   | PASS        |
+| 2.12.20    | PASS        |            |             | 3.4.1   | PASS        |
+| 2.12.21    | PASS        |            |             | 3.4.2   | PASS        |
+|            |             |            |             | 3.4.3   | PASS        |
 |            |             |            |             | 3.5.0   | PASS        |
 |            |             |            |             | 3.5.1   | PASS        |
 |            |             |            |             | 3.5.2   | PASS        |
@@ -97,3 +98,4 @@ Plugin's bugfixes are delivered as x.y.z.λ.
 |            |             |            |             | 3.8.4   | PASS        |
 |            |             |            |             | 3.9.0   | PASS        |
 |            |             |            |             | 3.10.0  | PASS        |
+|            |             |            |             | 3.10.1  | PASS        |
