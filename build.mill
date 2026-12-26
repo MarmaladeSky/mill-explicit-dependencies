@@ -1,6 +1,6 @@
 //| mill-jvm-version: system
 //| mvnDeps:
-//|   - "org.typelevel::scalac-options:0.1.9"
+//|   - "org.typelevel::scalac-options:0.1.11"
 //|   - "com.lihaoyi::mill-contrib-buildinfo:$MILL_VERSION"
 
 package build
