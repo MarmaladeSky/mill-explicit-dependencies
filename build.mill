@@ -16,12 +16,12 @@ object `mill-explicit-dependencies`
 
   def artifactName = "mill-explicit-dependencies"
 
-  def millVersion = "1.4.1"
+  def millVersion = "1.4.2"
 
-  def publishVersion = "1.4.1"
+  def publishVersion = "1.4.2-SNAPSHOT"
   // versions are aligned with ones used by mill of the given version
   def scalaVersion = "3.9.0"
-  def zincVersion = "2.1.1"
+  def zincVersion = "2.1.3"
   def upickleVersion = "4.4.3"
 
   def scalacOptions = {
